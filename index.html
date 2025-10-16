@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loja de Impressos — Minha Marca</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Minha Loja de Impressos</h1>
+      <nav>
+        <button id="cart-btn" aria-label="Abrir carrinho">🛒 <span id="cart-count">0</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="hero">
+      <h2>Impressos fofos e modernos</h2>
+      <p>Planners, posters, cartões e muito mais — prontos para imprimir ou enviar em versão física.</p>
+    </section>
+
+    <section id="produtos" class="produtos-grid"></section>
+
+    <section id="checkout" class="checkout modal hidden">
+      <div class="modal-content">
+        <button class="close-modal" id="close-checkout">×</button>
+        <h3>Seu carrinho</h3>
+        <div id="cart-items"></div>
+        <p id="cart-total"></p>
+        <div class="checkout-actions">
+          <button id="buy-simulate">Pagar (Simular)</button>
+          <button id="buy-mercadopago">Pagar com Mercado Pago</button>
+        </div>
+        <p class="small">No modo simulado a compra não é processada — use a integração do Mercado Pago com o backend para pagamentos reais.</p>
+      </div>
+    </section>
+
+    <section id="sucesso" class="modal hidden">
+      <div class="modal-content">
+        <button class="close-modal" id="close-success">×</button>
+        <h3>Obrigado pela compra!</h3>
+        <p id="success-msg"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Minha Marca — Impressos artesanais</p>
+    </div>
+  </footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
